@@ -1,0 +1,284 @@
+{
+  "diagramType": 1,
+  "data": {
+    "nodes": [
+      {
+        "id": "users-entity",
+        "type": "Entity",
+        "position": { "x": 500, "y": 100 },
+        "data": { "label": "users", "type": "Regular" },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "categories-entity",
+        "type": "Entity",
+        "position": { "x": 100, "y": 400 },
+        "data": { "label": "categories", "type": "Regular" },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "locations-entity",
+        "type": "Entity",
+        "position": { "x": 900, "y": 400 },
+        "data": { "label": "locations", "type": "Regular" },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "issues-entity",
+        "type": "Entity",
+        "position": { "x": 500, "y": 400 },
+        "data": { "label": "issues", "type": "Weak" },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "comments-entity",
+        "type": "Entity",
+        "position": { "x": 300, "y": 700 },
+        "data": { "label": "comments", "type": "Weak" },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "notifications-entity",
+        "type": "Entity",
+        "position": { "x": 700, "y": 100 },
+        "data": { "label": "notifications", "type": "Weak" },
+        "measured": { "width": 110, "height": 50 }
+      },
+      {
+        "id": "issue-logs-entity",
+        "type": "Entity",
+        "position": { "x": 700, "y": 700 },
+        "data": { "label": "issue_logs", "type": "Weak" },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "user-id-attr",
+        "parentId": "users-entity",
+        "type": "Attribute",
+        "position": { "x": 0, "y": -60 },
+        "data": { "label": "user_id", "types": { "Unique": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "user-email-attr",
+        "parentId": "users-entity",
+        "type": "Attribute",
+        "position": { "x": -120, "y": 0 },
+        "data": { "label": "email", "types": { "Unique": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "category-id-attr",
+        "parentId": "categories-entity",
+        "type": "Attribute",
+        "position": { "x": 0, "y": -60 },
+        "data": { "label": "category_id", "types": { "Unique": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "location-id-attr",
+        "parentId": "locations-entity",
+        "type": "Attribute",
+        "position": { "x": 0, "y": -60 },
+        "data": { "label": "location_id", "types": { "Unique": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "issue-id-attr",
+        "parentId": "issues-entity",
+        "type": "Attribute",
+        "position": { "x": 0, "y": -60 },
+        "data": { "label": "issue_id", "types": { "Unique": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "issue-userid-attr",
+        "parentId": "issues-entity",
+        "type": "Attribute",
+        "position": { "x": -120, "y": -20 },
+        "data": { "label": "user_id", "types": { "Derived": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "issue-categoryid-attr",
+        "parentId": "issues-entity",
+        "type": "Attribute",
+        "position": { "x": 120, "y": -20 },
+        "data": { "label": "category_id", "types": { "Derived": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "issue-locationid-attr",
+        "parentId": "issues-entity",
+        "type": "Attribute",
+        "position": { "x": 120, "y": 40 },
+        "data": { "label": "location_id", "types": { "Derived": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "comment-id-attr",
+        "parentId": "comments-entity",
+        "type": "Attribute",
+        "position": { "x": 0, "y": -60 },
+        "data": { "label": "comment_id", "types": { "Unique": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "comment-issueid-attr",
+        "parentId": "comments-entity",
+        "type": "Attribute",
+        "position": { "x": -120, "y": 0 },
+        "data": { "label": "issue_id", "types": { "Derived": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "comment-userid-attr",
+        "parentId": "comments-entity",
+        "type": "Attribute",
+        "position": { "x": 120, "y": 0 },
+        "data": { "label": "user_id", "types": { "Derived": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "notification-id-attr",
+        "parentId": "notifications-entity",
+        "type": "Attribute",
+        "position": { "x": 0, "y": -60 },
+        "data": { "label": "notification_id", "types": { "Unique": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "notification-userid-attr",
+        "parentId": "notifications-entity",
+        "type": "Attribute",
+        "position": { "x": -120, "y": 0 },
+        "data": { "label": "user_id", "types": { "Derived": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "log-id-attr",
+        "parentId": "issue-logs-entity",
+        "type": "Attribute",
+        "position": { "x": 0, "y": -60 },
+        "data": { "label": "log_id", "types": { "Unique": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "log-issueid-attr",
+        "parentId": "issue-logs-entity",
+        "type": "Attribute",
+        "position": { "x": -120, "y": 0 },
+        "data": { "label": "issue_id", "types": { "Derived": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "log-userid-attr",
+        "parentId": "issue-logs-entity",
+        "type": "Attribute",
+        "position": { "x": 120, "y": 0 },
+        "data": { "label": "user_id", "types": { "Derived": true } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "user-reports-issue-rel",
+        "type": "Relationship",
+        "position": { "x": 500, "y": 250 },
+        "data": { "label": "Reports", "sourceEntityDetails": { "id": "users-entity" }, "targetEntityDetails": { "id": "issues-entity" } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "category-classifies-issue-rel",
+        "type": "Relationship",
+        "position": { "x": 300, "y": 400 },
+        "data": { "label": "Classifies", "sourceEntityDetails": { "id": "categories-entity" }, "targetEntityDetails": { "id": "issues-entity" } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "location-pinpoints-issue-rel",
+        "type": "Relationship",
+        "position": { "x": 700, "y": 400 },
+        "data": { "label": "Pinpoints", "sourceEntityDetails": { "id": "locations-entity" }, "targetEntityDetails": { "id": "issues-entity" } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "issue-has-comment-rel",
+        "type": "Relationship",
+        "position": { "x": 400, "y": 550 },
+        "data": { "label": "Has", "sourceEntityDetails": { "id": "issues-entity" }, "targetEntityDetails": { "id": "comments-entity" } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "user-writes-comment-rel",
+        "type": "Relationship",
+        "position": { "x": 400, "y": 250 },
+        "data": { "label": "Writes", "sourceEntityDetails": { "id": "users-entity" }, "targetEntityDetails": { "id": "comments-entity" } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "user-receives-notification-rel",
+        "type": "Relationship",
+        "position": { "x": 600, "y": 100 },
+        "data": { "label": "Receives", "sourceEntityDetails": { "id": "users-entity" }, "targetEntityDetails": { "id": "notifications-entity" } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "issue-has-log-rel",
+        "type": "Relationship",
+        "position": { "x": 600, "y": 550 },
+        "data": { "label": "Has", "sourceEntityDetails": { "id": "issues-entity" }, "targetEntityDetails": { "id": "issue-logs-entity" } },
+        "measured": { "width": 100, "height": 50 }
+      },
+      {
+        "id": "user-actions-log-rel",
+        "type": "Relationship",
+        "position": { "x": 600, "y": 250 },
+        "data": { "label": "Actions", "sourceEntityDetails": { "id": "users-entity" }, "targetEntityDetails": { "id": "issue-logs-entity" } },
+        "measured": { "width": 100, "height": 50 }
+      }
+    ],
+    "edges": [
+      { "id": "e-u1", "type": "Attribute", "source": "users-entity", "target": "user-id-attr" },
+      { "id": "e-u2", "type": "Attribute", "source": "users-entity", "target": "user-email-attr" },
+      { "id": "e-c1", "type": "Attribute", "source": "categories-entity", "target": "category-id-attr" },
+      { "id": "e-l1", "type": "Attribute", "source": "locations-entity", "target": "location-id-attr" },
+      { "id": "e-i1", "type": "Attribute", "source": "issues-entity", "target": "issue-id-attr" },
+      { "id": "e-i2", "type": "Attribute", "source": "issues-entity", "target": "issue-userid-attr" },
+      { "id": "e-i3", "type": "Attribute", "source": "issues-entity", "target": "issue-categoryid-attr" },
+      { "id": "e-i4", "type": "Attribute", "source": "issues-entity", "target": "issue-locationid-attr" },
+      { "id": "e-cm1", "type": "Attribute", "source": "comments-entity", "target": "comment-id-attr" },
+      { "id": "e-cm2", "type": "Attribute", "source": "comments-entity", "target": "comment-issueid-attr" },
+      { "id": "e-cm3", "type": "Attribute", "source": "comments-entity", "target": "comment-userid-attr" },
+      { "id": "e-n1", "type": "Attribute", "source": "notifications-entity", "target": "notification-id-attr" },
+      { "id": "e-n2", "type": "Attribute", "source": "notifications-entity", "target": "notification-userid-attr" },
+      { "id": "e-il1", "type": "Attribute", "source": "issue-logs-entity", "target": "log-id-attr" },
+      { "id": "e-il2", "type": "Attribute", "source": "issue-logs-entity", "target": "log-issueid-attr" },
+      { "id": "e-il3", "type": "Attribute", "source": "issue-logs-entity", "target": "log-userid-attr" },
+      { "id": "rel-e1s", "type": "Relationship", "source": "user-reports-issue-rel", "target": "users-entity" },
+      { "id": "rel-e1t", "type": "Relationship", "source": "user-reports-issue-rel", "target": "issues-entity" },
+      { "id": "rel-e2s", "type": "Relationship", "source": "category-classifies-issue-rel", "target": "categories-entity" },
+      { "id": "rel-e2t", "type": "Relationship", "source": "category-classifies-issue-rel", "target": "issues-entity" },
+      { "id": "rel-e3s", "type": "Relationship", "source": "location-pinpoints-issue-rel", "target": "locations-entity" },
+      { "id": "rel-e3t", "type": "Relationship", "source": "location-pinpoints-issue-rel", "target": "issues-entity" },
+      { "id": "rel-e4s", "type": "Relationship", "source": "issue-has-comment-rel", "target": "issues-entity" },
+      { "id": "rel-e4t", "type": "Relationship", "source": "issue-has-comment-rel", "target": "comments-entity" },
+      { "id": "rel-e5s", "type": "Relationship", "source": "user-writes-comment-rel", "target": "users-entity" },
+      { "id": "rel-e5t", "type": "Relationship", "source": "user-writes-comment-rel", "target": "comments-entity" },
+      { "id": "rel-e6s", "type": "Relationship", "source": "user-receives-notification-rel", "target": "users-entity" },
+      { "id": "rel-e6t", "type": "Relationship", "source": "user-receives-notification-rel", "target": "notifications-entity" },
+      { "id": "rel-e7s", "type": "Relationship", "source": "issue-has-log-rel", "target": "issues-entity" },
+      { "id": "rel-e7t", "type": "Relationship", "source": "issue-has-log-rel", "target": "issue-logs-entity" },
+      { "id": "rel-e8s", "type": "Relationship", "source": "user-actions-log-rel", "target": "users-entity" },
+      { "id": "rel-e8t", "type": "Relationship", "source": "user-actions-log-rel", "target": "issue-logs-entity" }
+    ],
+    "viewport": { "x": -200, "y": -150, "zoom": 0.8 }
+  },
+  "name": "MunicipalityIssueTracker",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 5757
+  },
+  "id": 4770,
+  "updatedAtTimestamp": 1756188862
+}
